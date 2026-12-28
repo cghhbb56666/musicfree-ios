@@ -40,7 +40,7 @@ jobs:
       # letting the runner silently upgrade.
       - uses: maxim-lobanov/setup-xcode@v1
         with:
-          xcode-version: '16.2'
+          xcode-version: '26.2'
 
       # actions/runner-images#13560: recent macos-15 images ship Xcode 16.x
       # without the matching iOS *simulator* runtime. ibtool then rejects EVERY
@@ -104,9 +104,9 @@ jobs:
           path: |
             ~/.npm
             upstream/ios/Pods
-          key: ${{ runner.os }}-xcode16.2-mf-${{ hashFiles('upstream/package-lock.json', 'upstream/ios/Podfile', 'upstream/ios/Podfile.properties.json', 'overlay/ios/LocalPods/MusicFreeNative/MusicFreeNative.podspec') }}
+          key: ${{ runner.os }}-xcode26.2-mf-${{ hashFiles('upstream/package-lock.json', 'upstream/ios/Podfile', 'upstream/ios/Podfile.properties.json', 'overlay/ios/LocalPods/MusicFreeNative/MusicFreeNative.podspec') }}
           restore-keys: |
-            ${{ runner.os }}-xcode16.2-mf-
+            ${{ runner.os }}-xcode26.2-mf-
 
       # Fail fast (in seconds) if ibtool still cannot compile the launch
       # storyboard, instead of burning ~18 minutes on the full RN archive.

@@ -28,7 +28,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-15-intel
+    runs-on: macos-15
     timeout-minutes: 120
     outputs:
       upstream_ref: ${{ steps.ref.outputs.ref }}
